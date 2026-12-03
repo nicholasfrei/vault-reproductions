@@ -27,7 +27,7 @@ Paths beginning `.agents/` and scenario paths are repository-relative; bundled l
 - Read the complete scenario and relevant supporting files, the requested change, and supplied evidence. Inspect the diff when available; distinguish pre-existing problems from changes under review.
 - Use prior findings and notes if supplied. Resolve or carry forward actionable findings based on the current files, rather than trusting an earlier readiness label.
 - Read the selected type in the author's [outline](../vault-scenario-author/assets/template.md). For script work, also read its [script guidance](../vault-scenario-author/references/scripts.md).
-- If local tool context is needed, read the relevant sections of `.agents/instructions/internal-tools.md` when present. Its absence alone does not block review.
+- If local tool context is needed, read the relevant sections of `~/.config/opencode/AGENTS.md`.
 
 ## Step 2 — Check quality
 

@@ -28,7 +28,7 @@ Paths beginning `.agents/` and scenario paths are relative to the repository roo
 - Search the topic-folder `README.md`, relevant neighboring files, and `KNOWN_BUGS.md` for overlap. Prefer a bounded update when existing content already covers the goal.
 - Choose one primary type and the narrowest existing topic directory. Inspect one relevant neighbor for command and placement conventions; read more only to resolve a specific uncertainty.
 - For maintenance, identify which claims, commands, or versions changed. Make no edit when the evidence supports no change. Confirm a material scope expansion with the user.
-- If local tooling matters, read the relevant sections of `.agents/instructions/internal-tools.md` when available. Use supplied paths or documented alternatives when it is absent.
+- If local tooling matters, read the relevant sections of `~/.config/opencode/AGENTS.md`.
 
 ## Step 2 — Write the scenario
 
