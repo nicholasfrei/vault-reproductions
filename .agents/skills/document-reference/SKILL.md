@@ -41,7 +41,8 @@ Use existing version output when supplied (`vault version` or `vault status` for
 
 ## Step 2 — Locate Authoritative Evidence
 
-Reference `.agents/instructions/internal-tools.md`.
+For local repository and tooling context, read the relevant sections of
+`~/.config/opencode/AGENTS.md`.
 
 - Prefer `web-unified-docs` for official documentation and changelog content when that clone exists.
 - Search the relevant product directory for the exact error, endpoint, configuration key, or feature; read the matching section and its prerequisites.
