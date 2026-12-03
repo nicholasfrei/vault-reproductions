@@ -51,6 +51,7 @@ This repository is designed to be a living library of support and troubleshootin
 - State the impact and available recovery path beside destructive commands. Scope cleanup to resources created by the scenario.
 - Record checks actually performed and relevant blockers. Syntax checks and printed success messages are not proof of runtime behavior.
 - Keep raw customer evidence and credentials out of tracked files; retain only sanitized excerpts needed to explain the result.
+- When working on a known Vault Jira issue, put agent-created scratch files for that work in drafts/<JIRA-KEY>/ (for example, drafts/VAULT-50722/). Reuse the same folder across triage, reproduction, and review. If no Jira key is known, use drafts/<scenario-slug>/ only if a file is needed. 
 
 ## Scenario index formatting
 
